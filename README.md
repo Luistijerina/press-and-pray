@@ -2,7 +2,7 @@
 Press & Pray
 A phone-friendly tracker for crapless bubble craps. Split your bankroll into bullets, press your hits, and try to reach your cashout before the 7 shows up.
 
-Open the app: https://YOUR-USERNAME.github.io/press-and-pray/
+Open the app: https://Luistijerina.github.io/press-and-pray/
 
 What it does
 Fits your bankroll. Sliders set the bankroll ($250 to $2,000), number of bullets and cashout goal. Starting bets resize to match.
